@@ -94,7 +94,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Reinsurance Group Of America Underwriting Decision Structure](https://apis.io/json-structure/reinsurance-group-of-america/reinsurance-group-of-america-underwriting-decision-structure/)
+- [Reinsurance Group of America Underwriting Decision Structure](https://apis.io/json-structure/reinsurance-group-of-america/reinsurance-group-of-america-underwriting-decision-structure/)
 
 #### JSON-LD (1)
 
@@ -112,8 +112,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Reinsurance Group Of America Health Score Example](https://apis.io/examples/reinsurance-group-of-america/reinsurance-group-of-america-health-score-example/)
-- [Reinsurance Group Of America Underwriting Decision Example](https://apis.io/examples/reinsurance-group-of-america/reinsurance-group-of-america-underwriting-decision-example/)
+- [Reinsurance Group of America Health Score Example](https://apis.io/examples/reinsurance-group-of-america/reinsurance-group-of-america-health-score-example/)
+- [Reinsurance Group of America Underwriting Decision Example](https://apis.io/examples/reinsurance-group-of-america/reinsurance-group-of-america-underwriting-decision-example/)
 
 #### Governance rules (1)
 
@@ -125,25 +125,25 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Reinsurance Group Of America Domain Security](https://apis.io/security/reinsurance-group-of-america/reinsurance-group-of-america-domain-security/)
+- [Reinsurance Group of America Domain Security](https://apis.io/security/reinsurance-group-of-america/reinsurance-group-of-america-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Reinsurance Group Of America Plans Pricing](https://apis.io/plans/reinsurance-group-of-america/reinsurance-group-of-america-plans-pricing/)
+- [Reinsurance Group of America Plans Pricing](https://apis.io/plans/reinsurance-group-of-america/reinsurance-group-of-america-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Reinsurance Group Of America Rate Limits](https://apis.io/rate-limits/reinsurance-group-of-america/reinsurance-group-of-america-rate-limits/)
+- [Reinsurance Group of America Rate Limits](https://apis.io/rate-limits/reinsurance-group-of-america/reinsurance-group-of-america-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Reinsurance Group Of America Finops](https://apis.io/finops/reinsurance-group-of-america/reinsurance-group-of-america-finops/)
+- [Reinsurance Group of America Finops](https://apis.io/finops/reinsurance-group-of-america/reinsurance-group-of-america-finops/)
 
 ## Where to find this API
 
@@ -151,22 +151,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.rgare.com/)
 - [Documentation](https://www.rgare.com/solutions/all-products-and-services)
+- [Terms of service](https://www.rgare.com/our-company/responsibility/policies-and-governance-center/policy-and-rights/legal-notice-and-terms-of-use)
+- [Privacy policy](https://www.rgare.com/our-company/responsibility/policies-and-governance-center/policy-and-rights/privacy-policy)
 - [GitHub](https://github.com/rgare)
 
 ## API Evangelist rating
 
-**Kin Score 15.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 15.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 13.2 |
+| Contract quality | 15.7 |
 | Contract governance | 23.5 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 1.9** — human-only
+**Agent readiness 1.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,8 +191,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.6** — Insurance
+**Regulatory alignment 4.4** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reinsurance-group-of-america/](https://apis.io/providers/reinsurance-group-of-america/).
 
